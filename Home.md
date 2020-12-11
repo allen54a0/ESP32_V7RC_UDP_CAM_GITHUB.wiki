@@ -26,7 +26,12 @@ This Program is used with V7RC app @ Apple Store and Google Play. It can be used
 
 目前推薦的小轉板，可以很快的用來評估V7RC加上ESP32 CAM 的功能
 
+很精簡的小板子，但是可以作蠻多事情的。正面是UART 跟程式更新按鈕
+
 ![ROBOTW ESP32 CAM adapter board for V7RC App  front](https://github.com/allen54a0/ESP32_V7RC_UDP_CAM_GITHUB/blob/main/ROBOTW_ESP32CAM_BOARD.jpg)
+
+背面拉出4 路的PWM 可以用來控制四路的Servo (舵機)  
+輸入電源範圍是7.4V ~ 24V 
 
 ![ROBOTW ESP32 CAM adapter board for V7RC App  Back](https://github.com/allen54a0/ESP32_V7RC_UDP_CAM_GITHUB/blob/main/ROBOTW_ESP32CAM_BACK.jpg)
   
